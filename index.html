@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новинний портал</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f3f5;
+            margin: 0;
+            color: #333;
+        }
+
+        /* Шапка сайту */
+        header {
+            background-color: #172554;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        /* Навігація */
+        nav {
+            background-color: #1e40af;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Основна частина */
+        main {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* Контейнер новин */
+        .news-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        /* Окремий блок новин */
+        .news-card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .news-card h2 {
+            color: #1e40af;
+            border-bottom: 2px solid #dbeafe;
+            padding-bottom: 10px;
+        }
+
+        .news-card p {
+            line-height: 1.6;
+        }
+
+        .news-card a {
+            color: #1d4ed8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .news-card a:hover {
+            text-decoration: underline;
+        }
+
+        /* Підвал */
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* Адаптація для телефонів */
+        @media (max-width: 750px) {
+            .news-container {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>НОВИННИЙ ПОРТАЛ</h1>
+        <p>Актуальні події та цікава інформація</p>
+    </header>
+
+    <nav>
+        <a href="#technology">Технології</a>
+        <a href="#science">Наука</a>
+        <a href="#world">Світ</a>
+    </nav>
+
+    <main>
+
+        <div class="intro">
+            <h2>Останні новини</h2>
+            <p>Читайте найцікавіші матеріали з різних сфер життя.</p>
+        </div>
+
+        <div class="news-container">
+
+            <!-- Блок 1 -->
+            <section class="news-card" id="technology">
+                <h2>💻 Технології</h2>
+                <h3>Штучний інтелект змінює світ</h3>
+                <p>
+                    Сучасні технології штучного інтелекту
+                    активно розвиваються та допомагають
+                    автоматизувати різноманітні процеси.
+                </p>
+                <a href="#">Читати більше →</a>
+            </section>
+
+            <!-- Блок 2 -->
+            <section class="news-card" id="science">
+                <h2>🔬 Наука</h2>
+                <h3>Нові горизонти космічних досліджень</h3>
+                <p>
+                    Науковці продовжують досліджувати космос,
+                    відкриваючи нові можливості для людства
+                    та майбутніх космічних місій.
+                </p>
+                <a href="#">Читати більше →</a>
+            </section>
+
+            <!-- Блок 3 -->
+            <section class="news-card" id="world">
+                <h2>🌍 Світ</h2>
+                <h3>Міжнародна співпраця та розвиток</h3>
+                <p>
+                    Країни світу розвивають міжнародні
+                    відносини, співпрацюють у сфері економіки,
+                    освіти та культури.
+                </p>
+                <a href="#">Читати більше →</a>
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Новинний портал. Усі права захищені.</p>
+        <p>Навчальний HTML-проєкт</p>
+    </footer>
+
+</body>
+</html>
